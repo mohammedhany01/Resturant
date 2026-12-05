@@ -1,5 +1,9 @@
 # 🍔 EMBER | Restaurant Management System
 
+![Resturant live site](https://github.com/user-attachments/assets/99fadff2-c1aa-4b38-8e62-e96f65f99e2c)
+
+**Live demo:** https://resturant-zerox.vercel.app/customer/
+
 A full-stack restaurant management system built with **Django, Django REST Framework, HTML, CSS, and JavaScript**.
 
 EMBER provides a customer-facing restaurant website and a REST API for managing restaurant operations, including products, categories, customers, orders, payments, employees, and inventory.
